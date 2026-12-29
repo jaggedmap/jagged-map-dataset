@@ -1,0 +1,28 @@
+name,type,required,definition
+id,string,true,"Stable identifier for the finding, in the form JMD-001. Identifiers are not reused."
+finding,string,true,One plain-English sentence stating the result.
+verdict,category,true,"Editorial reading of the result. brilliant: the system or its users did well. breaks: a failure, harm or regression that matters. mixed: the result cuts both ways or has no single good direction."
+domain,category,true,Subject area of the task: Knowledge work; Health; Coding and automation; Factual accuracy; Science and maths; Agent safety; Cybersecurity; Search and the web.
+task,string,true,What the system or its users were asked to do.
+system,string,true,"The AI system, model or monitoring system measured."
+metric,string,true,The measure reported by the source.
+value,number,true,The reported number. Negative values are decreases.
+value_qualifier,category,true,exact: recorded as the source states it. rounded: the source rounds a figure whose underlying counts appear in caveats.
+unit,category,true,Unit of value and baseline_value. percent is a share from 0 to 100. percent change is a relative change. percentage points is an absolute difference between two percentages.
+better_when,category,true,"Direction of the metric: higher, lower, or context when neither direction is clearly better."
+comparison,string,true,"The baseline, control group or reference point for the value."
+baseline_value,number,false,"Numeric value of the comparison, in the same unit, when the source gives one."
+sample_size,integer,false,"Number of observations behind the value, when the source states it."
+sample_unit,string,false,What sample_size counts.
+measurement_period,string,false,"When the measurement was made, as an ISO 8601 date or interval, when the source states it."
+source_title,string,true,Title of the primary source.
+source_authors,string,false,"Short form of the named authors, when the source names them."
+source_publisher,string,true,"Journal, repository or organization that published the source."
+source_url,url,true,Link to the primary source. A DOI is used where one exists.
+source_type,category,true,"peer-reviewed, preprint, independent evaluation (run by a party other than the system's developer) or company evaluation (run and reported by the developer)."
+source_date,date,true,Date the cited version was first published. For a preprint this is the first posting date.
+source_locator,string,true,"Section, table or figure in the source where the value appears."
+explainer_url,url,false,"Jagged Map explainer that discusses the finding, when one exists."
+date_added,date,true,Date the row entered the dataset.
+last_verified,date,true,Date the value was last checked against the primary source.
+caveats,string,true,"Limits, study design and context needed to read the value correctly."

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "The Jagged Map Dataset: where AI is brilliant and where it breaks"
+version: "1.1"
+date-released: "2026-12-29"
+authors:
+  - name: "Jagged Map"
+    website: "https://jaggedmap.com"
+url: "https://jaggedmap.com/data"
+repository-code: "https://github.com/jaggedmap/jagged-map-dataset"
+license: CC-BY-4.0
+abstract: "A curated dataset of 72 measured findings on where AI systems perform well and where they fail, drawn from 25 primary sources. Each row records one result with its metric, value, baseline, sample size where reported, caveats and a link to the original study or evaluation. Coverage includes knowledge work, health, coding, factual accuracy, science, agent safety, cybersecurity and search."
+keywords:
+  - "artificial intelligence"
+  - "AI evaluation"
+  - "AI capabilities"
+  - "AI reliability"
+  - "AI safety"
+  - "large language models"
+  - "jagged frontier"
+  - "AI benchmarks"
+  - "AI productivity"
+  - "hallucination"

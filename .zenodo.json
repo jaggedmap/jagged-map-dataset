@@ -1,0 +1,97 @@
+{
+  "title": "The Jagged Map Dataset: where AI is brilliant and where it breaks",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-29",
+  "description": "<p>A curated dataset of 72 measured findings on where AI systems perform well and where they fail, drawn from 25 primary sources. Each row records one result with its metric, value, baseline, sample size where reported, caveats and a link to the original study or evaluation. Coverage includes knowledge work, health, coding, factual accuracy, science, agent safety, cybersecurity and search.</p><p><strong>Methodology.</strong> Each finding comes from a Jagged Map explainer or report and states a specific measured number. Every value was checked against its primary source on 29 December 2026, and the location in that source is recorded. Verdicts are editorial judgments.</p><p><strong>Limitations.</strong> This is a curated sample. Counts by verdict are not a success rate for AI.</p><p><strong>Citation.</strong> Jagged Map (2026). The Jagged Map Dataset: where AI is brilliant and where it breaks (Version 1.1) [Data set]. https://jaggedmap.com/data</p>",
+  "creators": [
+    {
+      "name": "Jagged Map",
+      "affiliation": "Jagged Map"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "artificial intelligence",
+    "AI evaluation",
+    "AI capabilities",
+    "AI reliability",
+    "AI safety",
+    "large language models",
+    "jagged frontier",
+    "AI benchmarks",
+    "AI productivity",
+    "hallucination"
+  ],
+  "version": "1.1",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://jaggedmap.com/data",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1287/orsc.2025.21838",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1126/science.ael6556",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2139/ssrn.6513059",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://ahrefs.com/blog/llmstxt-study/",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://openai.com/index/why-language-models-hallucinate/",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://deepmind.google/blog/introducing-alphaproof-code/",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://math.mit.edu/~drew/openai-bsd/",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://deploymentsafety.openai.com/gpt-6-2-cyber/gpt-6-2-cyber.pdf",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Temporal coverage refers to the publication dates of the cited sources: 2025-09-05/2026-12-24. Contact: hello@jaggedmap.com"
+}
